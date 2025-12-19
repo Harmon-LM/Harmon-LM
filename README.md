@@ -1,5 +1,14 @@
-## Hi there 👋
+## Hey hey 🤠
 
+What I'm using:
+- Medicaid/Medicare administrative data (T-MSIS/TAF, MBSF, Medicare Claims)
+- publicly available datasets and estimates (MBES/CBES, ACS, CDC WONDER, HCUP, CBO)
+- ...adding more to this list!
+
+What I'm building:
+- healthcare measure sets based on claims coding (ICD-10, HCPCS/CPT, NDC)
+- financial models
+- ...adding more to this list!
 <!--
 **Harmon-LM/Harmon-LM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
